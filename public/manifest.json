@@ -1,0 +1,17 @@
+{
+    "name": "Laravel Dairy App",
+    "short_name": "Laravel Dairy",
+    "start_url": "/",
+    "background_color": "#6777ef",
+    "description": "Laravel Dairy App",
+    "display": "fullscreen",
+    "theme_color": "#6777ef",
+    "icons": [
+        {
+            "src": "logo.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}
